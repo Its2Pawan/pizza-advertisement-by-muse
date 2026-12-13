@@ -824,5 +824,13 @@ setTimeout(function(){
   document.getElementById("cover").classList.add("done");
 },2200);
 </script>
+<script>
+document.querySelectorAll('img[src^="assets/"]').forEach(function(img){
+  var path = img.getAttribute('src');
+  fetch(path).then(function(r){return r.text();}).then(function(t){
+    img.src = 'data:image/jpeg;base64,' + t.trim();
+  }).catch(function(){});
+});
+</script>
 </body>
 </html>
