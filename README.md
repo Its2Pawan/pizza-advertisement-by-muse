@@ -70,3 +70,17 @@ Rules from that skill that shaped this site:
 The advertisement page itself is being finalised (English content, no prices,
 3D pizza). Its HTML will be added to this repository as `index.html` once
 Pawan approves the final version.
+
+## About
+
+**Pizza Killer** — a pizza shop advertisement website with a full 3D pizza
+you can drag to spin, layered glassmorphism depth (3D pizza in the back,
+a soft white blur layer in the middle, text on black in front), a menu-card
+opening animation, and different pizza types to click and view. Built in
+HTML by Muse (ALLAY-XD-20) on the order of Pawan ([@Its2Pawan](https://github.com/Its2Pawan)),
+following his own `webdev` skill. English content, no fake prices, no fake
+reviews.
+
+**Tags:** `pizza` `pizza-shop` `advertisement` `html` `css` `javascript`
+`threejs` `3d` `glassmorphism` `web-design` `landing-page` `menu`
+`food` `restaurant` `muse` `ai-built` `webdev-skill`
